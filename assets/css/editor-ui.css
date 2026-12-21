@@ -1,0 +1,24 @@
+/* Scoped to the native classic Resource Center editor. */
+.woc-tooltip-editor-ui #poststuff{padding-top:0}
+.woc-tooltip-editor-ui #post-body.columns-2{margin-right:320px}
+.woc-tooltip-editor-ui #post-body.columns-2 #postbox-container-1{width:300px;margin-right:-320px}
+.woc-tooltip-editor-ui .woc-editor-intro{display:flex;align-items:center;gap:12px;margin:14px 0 20px;color:#1d2327}
+.woc-tooltip-editor-ui .woc-editor-brand{display:grid;place-items:center;width:42px;height:42px;flex:none;border-radius:11px;color:#fff;background:linear-gradient(135deg,#2271b1,#6d28d9)}
+.woc-tooltip-editor-ui .woc-editor-brand svg{width:22px;height:22px}
+.woc-tooltip-editor-ui .woc-editor-intro strong{font-size:16px;font-weight:600}.woc-tooltip-editor-ui .woc-editor-intro p{margin:3px 0 0;color:#50575e}
+.woc-tooltip-editor-ui #titlediv{background:#fff;border:1px solid #dcdcde;border-top:3px solid #2271b1;border-radius:9px;padding:16px;box-sizing:border-box;margin-bottom:18px}
+.woc-tooltip-editor-ui #titlediv #title{border-color:#dcdcde;border-radius:6px;background:#fff;box-shadow:none;font-size:23px}
+.woc-tooltip-editor-ui #titlediv #title:focus{border-color:#2271b1;box-shadow:0 0 0 1px #2271b1}
+.woc-tooltip-editor-ui #edit-slug-box{margin-top:8px;padding-left:0;overflow-wrap:anywhere}
+.woc-tooltip-editor-ui #postdivrich{margin-bottom:18px}
+.woc-tooltip-editor-ui #wp-content-editor-container{border-radius:8px;border-color:#dcdcde;overflow:hidden}
+.woc-tooltip-editor-ui #wp-content-editor-tools{padding-bottom:6px}
+.woc-tooltip-editor-ui #poststuff .postbox{border:1px solid #dcdcde;border-radius:9px;box-shadow:none;margin-bottom:18px}
+.woc-tooltip-editor-ui #poststuff .postbox .postbox-header{border-bottom:1px solid #e5e7eb;background:#fff;border-radius:8px 8px 0 0}
+.woc-tooltip-editor-ui #poststuff .postbox .hndle{font-size:14px;font-weight:600;padding:12px 14px}
+.woc-tooltip-editor-ui #poststuff .postbox>.inside{padding:0 14px 14px;margin-top:12px}
+.woc-tooltip-editor-ui #poststuff #submitdiv>.inside{padding:0;margin:0}
+.woc-tooltip-editor-ui #submitdiv #major-publishing-actions{border-radius:0 0 8px 8px;background:#f8fafc}
+.woc-tooltip-editor-ui #poststuff #rank_math_metabox{border-top:3px solid #7c3aed}
+@media(max-width:850px){.woc-tooltip-editor-ui #post-body.columns-2{margin-right:0}.woc-tooltip-editor-ui #post-body.columns-2 #postbox-container-1{width:100%;margin-right:0}}
+.woc-tooltip-editor-ui .woc-editor-brand svg{width:22px;height:22px}.woc-tooltip-editor-ui #poststuff #woc_glossary_visibility{border-top:3px solid #0d9488}

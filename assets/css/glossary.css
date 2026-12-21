@@ -1,0 +1,21 @@
+.woc-glossary{width:100%;box-sizing:border-box}.woc-glossary *{box-sizing:border-box}.woc-glossary [hidden]{display:none!important}.woc-g-controls label{display:block;font-weight:600;margin-bottom:.4rem}.woc-glossary .woc-g-search{display:block;width:100%;max-width:100%;padding:.7rem 1rem;border:1px solid var(--woc-g-nav-border);border-radius:8px;background:var(--woc-g-nav-bg);color:var(--woc-g-nav-text);margin-bottom:1rem}.woc-g-search::placeholder{color:var(--woc-g-nav-text);opacity:.75}.woc-g-nav{display:flex;flex-wrap:wrap;gap:6px}.woc-glossary .woc-g-nav button{min-width:40px;min-height:40px;padding:6px 10px;border:1px solid var(--woc-g-nav-border);border-radius:6px;background:var(--woc-g-nav-bg);color:var(--woc-g-nav-text);font:inherit;font-weight:600;line-height:1.2;cursor:pointer;box-shadow:none;text-transform:none}.woc-glossary .woc-g-nav button:hover:not(:disabled){background:var(--woc-g-hover-bg);color:var(--woc-g-hover-text)}.woc-glossary .woc-g-nav button[aria-pressed=true]{background:var(--woc-g-active-bg);color:var(--woc-g-active-text)}.woc-glossary .woc-g-nav button:disabled{background:var(--woc-g-disabled-bg);color:var(--woc-g-disabled-text);cursor:default;opacity:1}.woc-glossary button:focus-visible,.woc-glossary input:focus-visible{outline:2px solid var(--woc-g-focus);outline-offset:3px}.woc-glossary .woc-g-letter{color:var(--woc-g-section);font-size:1.6rem;margin:1.5rem 0 .8rem;border-bottom:1px solid var(--woc-g-nav-border);padding-bottom:.4rem}.woc-g-items{display:grid;gap:1rem}.woc-g-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.woc-glossary .woc-g-card{background:var(--woc-g-card-bg);border:1px solid var(--woc-g-card-border);border-radius:10px;padding:1rem;color:var(--woc-g-definition);overflow-wrap:anywhere}.woc-glossary .woc-g-card h3,.woc-glossary .woc-g-card h4{color:var(--woc-g-term);font-size:var(--woc-g-term-font-size,1.15rem);margin:0 0 .5rem}.woc-glossary .woc-g-card p:last-child{margin-bottom:0}.woc-g-count{margin:.8rem 0}.woc-g-card img{max-width:100%;height:auto}@media(max-width:600px){.woc-g-grid{grid-template-columns:1fr}.woc-glossary .woc-g-nav button{min-width:44px;min-height:44px}}
+
+.woc-glossary .woc-g-search{background:var(--woc-g-search-bg);color:var(--woc-g-search-text);border-color:var(--woc-g-search-border);border-radius:var(--woc-g-search-radius)}
+.woc-glossary .woc-g-search::placeholder{color:var(--woc-g-search-placeholder);opacity:1}
+.woc-glossary .woc-g-search:focus{border-color:var(--woc-g-search-focus-border);box-shadow:none;outline:2px solid var(--woc-g-search-focus-outline);outline-offset:2px}
+
+/* Optional typography overrides; legacy settings continue to inherit theme styles. */
+.woc-glossary .woc-g-definition{font-size:var(--woc-g-definition-font-size,inherit);line-height:var(--woc-g-definition-line-height,inherit)}
+ .woc-glossary[style*="--woc-g-definition-font-size:"] .woc-g-definition :is(p,ul,ol,li,blockquote){font-size:var(--woc-g-definition-font-size)}
+.woc-glossary[style*="--woc-g-definition-line-height:"] .woc-g-definition :is(p,ul,ol,li,blockquote){line-height:var(--woc-g-definition-line-height)}
+
+/* Progressive glossary pagination uses the selected navigation palette. */
+.woc-g-pagination{display:flex;justify-content:center;margin:1.5rem 0 0}
+.woc-glossary .woc-g-load-more{min-height:44px;padding:.75rem 1.5rem;border:1px solid var(--woc-g-nav-border);border-radius:8px;background:var(--woc-g-active-bg);color:var(--woc-g-active-text);font:inherit;font-weight:600;line-height:1.3;cursor:pointer;box-shadow:none;text-transform:none}
+.woc-glossary .woc-g-load-more:hover{background:var(--woc-g-hover-bg);color:var(--woc-g-hover-text)}
+.woc-glossary .woc-g-card h3:focus-visible{outline:2px solid var(--woc-g-focus);outline-offset:3px}
+
+/* Keep the pagination control visible and easy to tap on narrow screens. */
+.woc-glossary .woc-g-pagination:not([hidden]){display:flex;visibility:visible;width:100%;clear:both;justify-content:center}
+.woc-glossary .woc-g-pagination:not([hidden]) .woc-g-load-more{display:inline-flex;align-items:center;justify-content:center;visibility:visible;opacity:1;max-width:100%;white-space:normal;text-align:center}
+@media(max-width:782px){.woc-glossary .woc-g-pagination:not([hidden]) .woc-g-load-more{width:100%;min-height:48px;margin:0;flex-shrink:0}}
